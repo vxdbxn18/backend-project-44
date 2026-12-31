@@ -1,0 +1,20 @@
+{
+  "name": "@hexlet/code",
+  "version": "1.0.0",
+  "description": "Five short math games for the command line",
+  "type": "module",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "files": ["bin", "src"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vxdbxn18/backend-project-44.git"
+  },
+  "author": "vxdbxn18",
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/vxdbxn18/backend-project-44/issues"
+  },
+  "homepage": "https://github.com/vxdbxn18/backend-project-44#readme"
+}
