@@ -1,9 +1,9 @@
-.PHONY: install brain-games publish lint lint-fix test
+.PHONY: install brain-games brain-even brain-calc publish lint lint-fix test
 
 install:
 	npm ci
 
-brain-games brain-even:
+brain-games brain-even brain-calc:
 	node bin/$@.js
 
 publish:
