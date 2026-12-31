@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="711" viewBox="0 0 780 711" role="img" aria-labelledby="name description">
+<title id="name">Чётное число · brain-even</title>
+<desc id="description">Установка, три верных ответа и повторная партия с ошибкой. Запись вывода терминала.</desc>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+.r0{animation:r0 21.9s step-end infinite}@keyframes r0{0%{opacity:0}0.863%,100%{opacity:1}}
+.r1{animation:r1 21.9s step-end infinite}@keyframes r1{0%{opacity:0}3.452%,100%{opacity:1}}
+.r2{animation:r2 21.9s step-end infinite}@keyframes r2{0%{opacity:0}5.945%,100%{opacity:1}}
+.r3{animation:r3 21.9s step-end infinite}@keyframes r3{0%{opacity:0}6.616%,100%{opacity:1}}
+.r4{animation:r4 21.9s step-end infinite}@keyframes r4{0%{opacity:0}9.205%,100%{opacity:1}}
+.r5{animation:r5 21.9s step-end infinite}@keyframes r5{0%{opacity:0}11.699%,100%{opacity:1}}
+.r6{animation:r6 21.9s step-end infinite}@keyframes r6{0%{opacity:0}12.370%,100%{opacity:1}}
+.r7{animation:r7 21.9s step-end infinite}@keyframes r7{0%{opacity:0}15.658%,100%{opacity:1}}
+.r8{animation:r8 21.9s step-end infinite}@keyframes r8{0%{opacity:0}16.205%,100%{opacity:1}}
+.r9{animation:r9 21.9s step-end infinite}@keyframes r9{0%{opacity:0}19.174%,100%{opacity:1}}
+.r10{animation:r10 21.9s step-end infinite}@keyframes r10{0%{opacity:0}20.726%,100%{opacity:1}}
+.r11{animation:r11 21.9s step-end infinite}@keyframes r11{0%{opacity:0}21.274%,100%{opacity:1}}
+.r12{animation:r12 21.9s step-end infinite}@keyframes r12{0%{opacity:0}26.982%,100%{opacity:1}}
+.r13{animation:r13 21.9s step-end infinite}@keyframes r13{0%{opacity:0}28.534%,100%{opacity:1}}
+.r14{animation:r14 21.9s step-end infinite}@keyframes r14{0%{opacity:0}29.082%,100%{opacity:1}}
+.r15{animation:r15 21.9s step-end infinite}@keyframes r15{0%{opacity:0}34.790%,100%{opacity:1}}
+.r16{animation:r16 21.9s step-end infinite}@keyframes r16{0%{opacity:0}36.342%,100%{opacity:1}}
+.r17{animation:r17 21.9s step-end infinite}@keyframes r17{0%{opacity:0}36.890%,100%{opacity:1}}
+.r18{animation:r18 21.9s step-end infinite}@keyframes r18{0%{opacity:0}42.598%,100%{opacity:1}}
+.r19{animation:r19 21.9s step-end infinite}@keyframes r19{0%{opacity:0}44.151%,100%{opacity:1}}
+.r20{animation:r20 21.9s step-end infinite}@keyframes r20{0%{opacity:0}50.087%,100%{opacity:1}}
+.r21{animation:r21 21.9s step-end infinite}@keyframes r21{0%{opacity:0}51.685%,100%{opacity:1}}
+.r22{animation:r22 21.9s step-end infinite}@keyframes r22{0%{opacity:0}54.973%,100%{opacity:1}}
+.r23{animation:r23 21.9s step-end infinite}@keyframes r23{0%{opacity:0}55.521%,100%{opacity:1}}
+.r24{animation:r24 21.9s step-end infinite}@keyframes r24{0%{opacity:0}58.489%,100%{opacity:1}}
+.r25{animation:r25 21.9s step-end infinite}@keyframes r25{0%{opacity:0}60.041%,100%{opacity:1}}
+.r26{animation:r26 21.9s step-end infinite}@keyframes r26{0%{opacity:0}60.589%,100%{opacity:1}}
+.r27{animation:r27 21.9s step-end infinite}@keyframes r27{0%{opacity:0}61.137%,100%{opacity:1}}
+.r28{animation:r28 21.9s step-end infinite}@keyframes r28{0%{opacity:0}66.845%,100%{opacity:1}}
+.r29{animation:r29 21.9s step-end infinite}@keyframes r29{0%{opacity:0}68.397%,100%{opacity:1}}
+.r30{animation:r30 21.9s step-end infinite}@keyframes r30{0%{opacity:0}68.945%,100%{opacity:1}}
+.r31{animation:r31 21.9s step-end infinite}@keyframes r31{0%{opacity:0}76.251%,100%{opacity:1}}
+.progress{animation:timeline 21.9s linear infinite}
+@keyframes timeline{0%{transform:scaleX(0)}76.251%,100%{transform:scaleX(1)}}
+}
+</style>
+<rect x=".5" y=".5" width="779" height="710" rx="14" fill="#0d1522" stroke="#304058"/>
+<path d="M1 14Q1 1 14 1H766Q779 1 779 14V50H1Z" fill="#162233"/>
+<path d="M25 19l7 6-7 6m12 0h8" stroke="#56d9c4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="60" y="32" fill="#f3f6fa" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="18">Чётное число</text>
+<g font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="16">
+<text x="755" y="31" text-anchor="end" fill="#a8bbd5" font-size="15">brain-even</text>
+<rect x="1" y="50" width="778" height="2" fill="#28384d"/>
+<rect class="progress" x="1" y="50" width="778" height="2" fill="#47cdb8"/>
+<g xml:space="preserve">
+<text x="25" y="81"><tspan fill="#56d9c4" font-weight="700">$ </tspan><tspan class="r0" fill="#8bbfff" font-weight="700">npm ci</tspan></text>
+<text x="25" y="107"><tspan class="r1" fill="#a8bbd5">added 6 packages in 3s</tspan></text>
+<text x="25" y="132"><tspan class="r2" fill="#56d9c4" font-weight="700">$ </tspan><tspan class="r3" fill="#8bbfff" font-weight="700">npm link</tspan></text>
+<text x="25" y="158"><tspan class="r4" fill="#a8bbd5">added 1 package in 276ms</tspan></text>
+<text x="25" y="189"><tspan class="r5" fill="#56d9c4" font-weight="700">$ </tspan><tspan class="r6" fill="#8bbfff" font-weight="700">brain-even</tspan></text>
+<text x="25" y="209"><tspan class="r7" fill="#e2e8f4">Welcome to the Brain Games!</tspan></text>
+<text x="25" y="229"><tspan class="r8" fill="#a8bbd5">May I have your name? </tspan><tspan class="r9" fill="#f4f7ff" font-weight="700">Sam</tspan></text>
+<text x="25" y="249"><tspan class="r10" fill="#e2e8f4">Hello, Sam!</tspan></text>
+<text x="25" y="269"><tspan class="r11" fill="#f1cc8b">Answer "yes" if the number is even, otherwise answer "no".</tspan></text>
+<text x="25" y="289"><tspan class="r11" fill="#a8bbd5">Question: </tspan><tspan class="r11" fill="#f4f7ff" font-weight="700">71</tspan></text>
+<text x="25" y="309"><tspan class="r11" fill="#a8bbd5">Your answer: </tspan><tspan class="r12" fill="#76e5ab" font-weight="700">no</tspan></text>
+<text x="25" y="329"><tspan class="r13" fill="#76e5ab">Correct!</tspan></text>
+<text x="25" y="349"><tspan class="r14" fill="#a8bbd5">Question: </tspan><tspan class="r14" fill="#f4f7ff" font-weight="700">60</tspan></text>
+<text x="25" y="369"><tspan class="r14" fill="#a8bbd5">Your answer: </tspan><tspan class="r15" fill="#76e5ab" font-weight="700">yes</tspan></text>
+<text x="25" y="389"><tspan class="r16" fill="#76e5ab">Correct!</tspan></text>
+<text x="25" y="409"><tspan class="r17" fill="#a8bbd5">Question: </tspan><tspan class="r17" fill="#f4f7ff" font-weight="700">86</tspan></text>
+<text x="25" y="429"><tspan class="r17" fill="#a8bbd5">Your answer: </tspan><tspan class="r18" fill="#76e5ab" font-weight="700">yes</tspan></text>
+<text x="25" y="449"><tspan class="r19" fill="#76e5ab">Correct!</tspan></text>
+<rect class="r19" x="11" y="456" width="3" height="16" rx="1.5" fill="#76e5ab"/>
+<text x="25" y="469"><tspan class="r19" fill="#76e5ab" font-weight="700">Congratulations, Sam!</tspan></text>
+<text x="25" y="500"><tspan class="r20" fill="#56d9c4" font-weight="700">$ </tspan><tspan class="r21" fill="#8bbfff" font-weight="700">brain-even</tspan></text>
+<text x="25" y="520"><tspan class="r22" fill="#e2e8f4">Welcome to the Brain Games!</tspan></text>
+<text x="25" y="540"><tspan class="r23" fill="#a8bbd5">May I have your name? </tspan><tspan class="r24" fill="#f4f7ff" font-weight="700">Sam</tspan></text>
+<text x="25" y="560"><tspan class="r25" fill="#e2e8f4">Hello, Sam!</tspan></text>
+<text x="25" y="580"><tspan class="r26" fill="#f1cc8b">Answer "yes" if the number is even, otherwise answer "no".</tspan></text>
+<text x="25" y="600"><tspan class="r26" fill="#a8bbd5">Question: </tspan><tspan class="r26" fill="#f4f7ff" font-weight="700">39</tspan></text>
+<text x="25" y="620"><tspan class="r27" fill="#a8bbd5">Your answer: </tspan><tspan class="r28" fill="#ff9e92" font-weight="700">yes</tspan></text>
+<rect class="r29" x="11" y="627" width="3" height="16" rx="1.5" fill="#ff9e92"/>
+<text x="25" y="640"><tspan class="r29" fill="#ff9e92">'yes' is the wrong answer ;(. The correct answer was 'no'.</tspan></text>
+<text x="25" y="660"><tspan class="r30" fill="#ff9e92" font-weight="700">Let's try again, Sam!</tspan></text>
+<text x="25" y="685"><tspan class="r31" fill="#56d9c4" font-weight="700">$ </tspan></text>
+<rect class="r31" x="45" y="673" width="8" height="15" rx="1" fill="#56d9c4"/>
+</g>
+</g>
+</svg>
