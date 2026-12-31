@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "Five short math games for the command line",
   "type": "module",
+  "bin": {
+    "brain-games": "bin/brain-games.js"
+  },
   "engines": {
     "node": ">=22.14.0"
   },
