@@ -30,6 +30,7 @@ npm link
 | `brain-calc` | Вычисли сумму, разность или произведение. | [Смотреть](https://asciinema.org/a/Z9voKWS3HT0r2VYX) · [Запись](docs/brain-calc.cast) |
 | `brain-gcd` | Найди наибольший общий делитель двух чисел. | [Смотреть](https://asciinema.org/a/6b8Zp2QqY1Cks7MG) · [Запись](docs/brain-gcd.cast) |
 | `brain-progression` | Восстанови число на месте `..` в арифметической прогрессии. | [Смотреть](https://asciinema.org/a/RDHkxAjcJS3yYN4q) · [Запись](docs/brain-progression.cast) |
+| `brain-prime` | Определи, простое ли число. Ответь `yes` или `no`. | [Смотреть](https://asciinema.org/a/bE8qa0uN4Hr7TY38) · [Запись](docs/brain-prime.cast) |
 
 Ссылки «Смотреть» открывают временные демонстрации на asciinema.org. Копии в столбце «Запись» остаются в репозитории. Чтобы воспроизвести их локально, установи [asciinema](https://docs.asciinema.org/) и выполни, например, `asciinema play docs/brain-even.cast`.
 
