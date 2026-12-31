@@ -1,8 +1,6 @@
-import readlineSync from "readline-sync";
-
-const greet = () => {
+const greet = async (ask) => {
   console.log("Welcome to the Brain Games!");
-  const name = readlineSync.question("May I have your name? ");
+  const name = await ask("May I have your name? ");
   console.log(`Hello, ${name}!`);
   return name;
 };

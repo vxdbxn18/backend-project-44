@@ -3,8 +3,8 @@
 install:
 	npm ci
 
-brain-games:
-	node bin/brain-games.js
+brain-games brain-even:
+	node bin/$@.js
 
 publish:
 	npm publish --dry-run
