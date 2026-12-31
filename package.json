@@ -3,6 +3,11 @@
   "version": "1.0.0",
   "description": "Five short math games for the command line",
   "type": "module",
+  "scripts": {
+    "lint": "oxlint && oxfmt --check",
+    "lint:fix": "oxfmt && oxlint --fix",
+    "test": "node --test"
+  },
   "bin": {
     "brain-games": "bin/brain-games.js"
   },
@@ -25,5 +30,9 @@
   "homepage": "https://github.com/vxdbxn18/backend-project-44#readme",
   "dependencies": {
     "readline-sync": "^1.4.10"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0"
   }
 }
