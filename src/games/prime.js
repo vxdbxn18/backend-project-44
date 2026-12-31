@@ -1,5 +1,5 @@
 import runGame from "../index.js";
-import randomInt from "../random.js";
+import { randomGameNumber } from "../random.js";
 
 const description = 'Answer "yes" if given number is prime. Otherwise answer "no".';
 
@@ -12,7 +12,7 @@ export const isPrime = (number) => {
 };
 
 const generateRound = () => {
-  const number = randomInt(1, 100);
+  const number = randomGameNumber();
   return [String(number), isPrime(number) ? "yes" : "no"];
 };
 

@@ -8,11 +8,12 @@ const operations = {
   "-": (a, b) => a - b,
   "*": (a, b) => a * b,
 };
-const operators = Object.keys(operations);
+const maxOperand = 25;
 
 const generateRound = () => {
-  const left = randomInt(1, 25);
-  const right = randomInt(1, 25);
+  const left = randomInt(1, maxOperand);
+  const right = randomInt(1, maxOperand);
+  const operators = Object.keys(operations);
   const operator = operators[randomInt(0, operators.length - 1)];
   const question = `${left} ${operator} ${right}`;
   const result = operations[operator](left, right);
