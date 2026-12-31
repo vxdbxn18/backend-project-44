@@ -28,6 +28,7 @@ npm link
 | --- | --- | --- |
 | `brain-even` | Определи, чётное ли число. Ответь `yes` или `no`. | [Смотреть](https://asciinema.org/a/PoWt2QgFKr6oXxH4) · [Запись](docs/brain-even.cast) |
 | `brain-calc` | Вычисли сумму, разность или произведение. | [Смотреть](https://asciinema.org/a/Z9voKWS3HT0r2VYX) · [Запись](docs/brain-calc.cast) |
+| `brain-gcd` | Найди наибольший общий делитель двух чисел. | [Смотреть](https://asciinema.org/a/6b8Zp2QqY1Cks7MG) · [Запись](docs/brain-gcd.cast) |
 
 Ссылки «Смотреть» открывают временные демонстрации на asciinema.org. Копии в столбце «Запись» остаются в репозитории. Чтобы воспроизвести их локально, установи [asciinema](https://docs.asciinema.org/) и выполни, например, `asciinema play docs/brain-even.cast`.
 
